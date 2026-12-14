@@ -41,7 +41,8 @@ for n in range(rows):
 ```
 
 ## Sample Output
-![Uploading image.png…]()
+<img width="415" height="248" alt="image" src="https://github.com/user-attachments/assets/d8196144-e3fc-45c7-9f75-ed3ef3a1cad6" />
+
 
 ## Result
 Thus the Program executed successfully.
