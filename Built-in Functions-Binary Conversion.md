@@ -17,4 +17,4 @@ print(bin(a))
 <img width="253" height="103" alt="image" src="https://github.com/user-attachments/assets/f2776557-9cac-4cf1-8a1e-ff94248ff5be" />
 
 ## Result
-Thus the Program executed successfully.
+Thus the Program executed successfully
